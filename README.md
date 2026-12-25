@@ -24,11 +24,69 @@ Economista pela Universidade Regional do Cariri (2025), com experiência em roti
 
 ## 📂 Projeto em destaque
 
-### [📊 Controle de inadimplência em microcrédito](https://github.com/wandersondslima/controle-inadimplencia-microcredito)
+#
+---
 
-Projeto de estudo em R com **dados fictícios**: inadimplência por agente, município e atividade, prioridade de cobrança e pendências de documentos.
+## 📂 Projetos em destaque
+
+<div align="center">
+
+### 📊 Controle de Inadimplência em Microcrédito
+
+**Análise de dados financeiros utilizando R**
+
+</div>
+
+Projeto de estudo desenvolvido com **dados fictícios**, voltado à análise de inadimplência em operações de microcrédito, considerando diferentes agentes, municípios e atividades.
+
+**O que o projeto aborda:**
+- Análise do saldo em atraso;
+- Indicadores de inadimplência por agente e município;
+- Priorização de cobranças;
+- Monitoramento de pendências documentais.
+
+**Tecnologias:** R | Análise de Dados | Visualização de Dados
+
+<div align="center">
 
 [![Gráfico do saldo em atraso](https://raw.githubusercontent.com/wandersondslima/controle-inadimplencia-microcredito/main/resultados/saldo_em_atraso.png)](https://github.com/wandersondslima/controle-inadimplencia-microcredito)
+
+[![Acessar projeto](https://img.shields.io/badge/ACESSAR_PROJETO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wandersondslima/controle-inadimplencia-microcredito)
+
+</div>
+
+---
+
+### 🌱 PNAE e Agricultura Familiar no Ceará
+
+**Análise espacial dos anos pré e pós-pandemia (2016–2023)**
+
+Pesquisa acadêmica sobre a relação entre o Programa Nacional de Alimentação Escolar (PNAE), a agricultura familiar e o desenvolvimento rural no Ceará.
+
+**O que a pesquisa aborda:**
+- Análise da distribuição espacial dos indicadores;
+- Relação entre políticas públicas e agricultura familiar;
+- Comparação dos períodos pré e pós-pandemia;
+- Análise de dados socioeconômicos e territoriais.
+
+**Tecnologias:** R | sf | dplyr | spdep | tmap | Análise Espacial
+
+---
+
+### 📚 Estudos em Ciência de Dados
+
+Repositório de estudos e atividades práticas desenvolvidos a partir de trilhas de aprendizagem em Ciência de Dados.
+
+**Tecnologias:** Ciência de Dados | Programação
+
+<div align="center">
+
+[![Acessar estudos](https://img.shields.io/badge/ACESSAR_REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wandersondslima/ciencia-de-dados-cibele-russo)
+
+</div>
+
+---
+
 
 ---
 
