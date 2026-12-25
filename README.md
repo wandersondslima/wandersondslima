@@ -20,10 +20,6 @@ Economista pela Universidade Regional do Cariri (2025), com experiência em roti
 
 > Quer conversar sobre uma oportunidade? Vamos nos conectar: [LinkedIn](https://www.linkedin.com/in/franciscowandersondesousalima)\
 
----
-
-## 📂 Projeto em destaque
-
 #
 ---
 
