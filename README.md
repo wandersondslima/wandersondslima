@@ -51,20 +51,6 @@ Projeto de estudo desenvolvido com **dados fictícios**, voltado à análise de 
 
 </div>
 
----
-
-### 🌱 PNAE e Agricultura Familiar no Ceará
-
-**Análise espacial dos anos pré e pós-pandemia (2016–2023)**
-
-Pesquisa acadêmica sobre a relação entre o Programa Nacional de Alimentação Escolar (PNAE), a agricultura familiar e o desenvolvimento rural no Ceará.
-
-**O que a pesquisa aborda:**
-- Análise da distribuição espacial dos indicadores;
-- Relação entre políticas públicas e agricultura familiar;
-- Comparação dos períodos pré e pós-pandemia;
-- Análise de dados socioeconômicos e territoriais.
-
 **Tecnologias:** R | sf | dplyr | spdep | tmap | Análise Espacial
 
 ---
