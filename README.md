@@ -1,5 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C3A,100:1F6FEB&height=220&section=header&text=Wanderson%20Lima&fontSize=60&fontColor=ffffff&desc=Economist%20%7C%20Finance%20%26%20Data%20Analytics&descSize=20&descAlignY=68" width="100%" alt="Wanderson Lima - Economist">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=220&section=header&text=Wanderson%20Lima&fontSize=60&fontColor=ffffff&desc=Economist%20%7C%20Finance%20%26%20Data%20Analytics&descSize=20&descAlignY=68" alt="Wanderson Lima - Economist">
 
 <div align="center">
 
