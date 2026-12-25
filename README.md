@@ -12,7 +12,7 @@
 
 ## 💫 Sobre mim
 
-Economista pela Universidade Regional do Cariri (2025), com experiência em rotinas financeiras. Estudo SQL, Python e Power BI para análise de dados e tenho conhecimento em linguagem R.
+Economista pela Universidade Regional do Cariri (2025), com experiência em rotinas financeiras e administrativas. Programo em R e estudo SQL, Python e Power BI para análise de dados.
 
 - 🎯 Buscando oportunidade em auditoria, controles internos, controladoria e análise de dados
 - 📊 Conciliação bancária, contas a pagar e relatórios financeiros
@@ -22,14 +22,26 @@ Economista pela Universidade Regional do Cariri (2025), com experiência em roti
 
 ---
 
+## 📂 Projeto em destaque
+
+### [📊 Controle de inadimplência em microcrédito](https://github.com/wandersondslima/controle-inadimplencia-microcredito)
+
+Projeto de estudo em R com **dados fictícios**: inadimplência por agente, município e atividade, prioridade de cobrança e pendências de documentos.
+
+[![Gráfico do saldo em atraso](https://raw.githubusercontent.com/wandersondslima/controle-inadimplencia-microcredito/main/resultados/saldo_em_atraso.png)](https://github.com/wandersondslima/controle-inadimplencia-microcredito)
+
+---
+
 ## 💻 Conjunto de tecnologias
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-5B6B7B?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<sub>Python e Power BI em aprendizado.</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" alt="">
